@@ -56,10 +56,10 @@ require APP_ROOT . '/app/layout/header.php';
 
                     <?php foreach ($students as $row): ?>
                         <tr>
-                            <td class="nim"><?= e($row['nim']) ?></td>
-                            <td class="nama"><?= e($row['nama']) ?></td>
-                            <td><span class="badge"><?= e($row['program_studi']) ?></span></td>
-                            <td>
+                            <td class="nim" data-label="NIM"><?= e($row['nim']) ?></td>
+                            <td class="nama" data-label="Nama"><?= e($row['nama']) ?></td>
+                            <td data-label="Program Studi"><span class="badge"><?= e($row['program_studi']) ?></span></td>
+                            <td data-label="Aksi">
                                 <div class="actions">
                                     <a href="<?= url('/mahasiswa/edit') ?>?id=<?= (int) $row['id'] ?>"
                                        class="action-link">Edit</a>

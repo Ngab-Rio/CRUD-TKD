@@ -77,11 +77,11 @@ require APP_ROOT . '/app/layout/header.php';
                     <?php if ($rows !== []): ?>
                         <?php foreach ($rows as $row): ?>
                             <tr>
-                                <td class="nim">#<?= (int) $row['id'] ?></td>
-                                <td><?= e(number_format((float) $row['suhu'], 2)) ?> &deg;C</td>
-                                <td><?= e(number_format((float) $row['kelembapan'], 2)) ?> %</td>
-                                <td><span class="badge"><?= e($row['lokasi']) ?></span></td>
-                                <td class="nim"><?= e(date('d-m-Y H:i:s', strtotime((string) $row['waktu']))) ?></td>
+                                <td class="nim" data-label="ID">#<?= (int) $row['id'] ?></td>
+                                <td data-label="Suhu"><?= e(number_format((float) $row['suhu'], 2)) ?> &deg;C</td>
+                                <td data-label="Kelembapan"><?= e(number_format((float) $row['kelembapan'], 2)) ?> %</td>
+                                <td data-label="Lokasi"><span class="badge"><?= e($row['lokasi']) ?></span></td>
+                                <td class="nim" data-label="Waktu"><?= e(date('d-m-Y H:i:s', strtotime((string) $row['waktu']))) ?></td>
                             </tr>
                         <?php endforeach; ?>
                     <?php else: ?>
