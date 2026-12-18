@@ -582,6 +582,75 @@ textarea:focus {
     overflow-wrap: anywhere;
 }
 
+/* ---------- Chart Monitoring ---------- */
+
+.chart-panel {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
+.chart-wrap {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    padding: 24px;
+}
+
+
+/* ==============================
+   PAGINATION
+============================== */
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 22px;
+    border-top: 1px solid var(--border);
+}
+
+.pagination-info {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.pagination-links {
+    display: flex;
+    gap: 8px;
+}
+
+.pagination-btn {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    background: var(--surface);
+    color: var(--text);
+
+    font-size: 24px;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+a.pagination-btn:hover {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+
+.pagination-btn.disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+
 /* ---------- Responsive ---------- */
 
 /* Tablet & layar sedang */
@@ -763,6 +832,20 @@ textarea:focus {
     .form-actions .btn,
     .form-actions .btn-ghost {
         justify-content: center;
+    }
+
+    .chart-wrap {
+        height: 280px;
+        padding: 16px;
+    }
+
+    .pagination {
+        padding: 14px 16px;
+    }
+
+    .pagination-btn {
+        width: 34px;
+        height: 34px;
     }
 }
 
